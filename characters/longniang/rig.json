@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "modelName": "longniang-normal",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "canvasWidth": 1752,
   "canvasHeight": 2336,
   "headPivot": [
@@ -36,8 +36,8 @@
         870,
         220
       ],
-      "meshCols": 16,
-      "meshRows": 14,
+      "meshCols": 20,
+      "meshRows": 18,
       "src": "parts/back_hair.png",
       "bounds": {
         "x": 252,
@@ -46,7 +46,8 @@
         "h": 1989
       },
       "visible": true,
-      "opacity": 1
+      "opacity": 1,
+      "physicsScale": 1.55
     },
     {
       "id": "arm_R",
@@ -68,7 +69,8 @@
         "h": 743
       },
       "visible": true,
-      "opacity": 1
+      "opacity": 1,
+      "physicsScale": 1.3
     },
     {
       "id": "arm_L",
@@ -90,7 +92,8 @@
         "h": 743
       },
       "visible": true,
-      "opacity": 1
+      "opacity": 1,
+      "physicsScale": 1.3
     },
     {
       "id": "body_inner",
@@ -102,8 +105,8 @@
         870,
         540
       ],
-      "meshCols": 16,
-      "meshRows": 36,
+      "meshCols": 18,
+      "meshRows": 40,
       "src": "parts/body_inner.png",
       "bounds": {
         "x": 332,
@@ -112,7 +115,8 @@
         "h": 1850
       },
       "visible": true,
-      "opacity": 1
+      "opacity": 1,
+      "physicsScale": 1.35
     },
     {
       "id": "face_base",
@@ -124,8 +128,8 @@
         873,
         360
       ],
-      "meshCols": 14,
-      "meshRows": 14,
+      "meshCols": 20,
+      "meshRows": 20,
       "src": "parts/face_base.png",
       "bounds": {
         "x": 762,
@@ -542,8 +546,8 @@
         858,
         180
       ],
-      "meshCols": 14,
-      "meshRows": 16,
+      "meshCols": 18,
+      "meshRows": 20,
       "src": "parts/hair_bangs.png",
       "bounds": {
         "x": 714,
@@ -552,7 +556,8 @@
         "h": 540
       },
       "visible": true,
-      "opacity": 1
+      "opacity": 1,
+      "physicsScale": 1.45
     },
     {
       "id": "headwear",
@@ -574,7 +579,12 @@
         "h": 434
       },
       "visible": true,
-      "opacity": 1
+      "opacity": 1,
+      "physicsScale": 1.4
     }
-  ]
+  ],
+  "expressionAxes": {
+    "openMouth": -3,
+    "closedMouth": -3
+  }
 }
