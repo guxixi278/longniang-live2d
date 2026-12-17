@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "id": "longniang",
+  "creator": {
+    "name": "guxixi278",
+    "url": "https://github.com/guxixi278"
+  },
+  "order": 94,
+  "accent": "#A78BFA",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png",
+      "parts/face_base.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.09,
+      "offsetY": 5.5
+    }
+  },
+  "license": "CC-BY-NC-ND-4.0",
+  "i18n": {
+    "zh-CN": {
+      "name": "龙娘",
+      "studioTitle": "龙娘 Studio",
+      "tagline": "银白卷发龙角龙翼 · 粉紫瞳正常比例 · 25 件（NB3 逐层生成）",
+      "featureHint": "龙翼、粗尾与长发摆动",
+      "keywords": "龙娘 longniang 龙角 龙翼 换角色"
+    },
+    "en": {
+      "name": "龙娘",
+      "studioTitle": "龙娘 Studio",
+      "tagline": "Silver-white wavy hair, dragon horns and wings, pink-violet eyes, 25 parts (NB3 layered)",
+      "featureHint": "Dragon wings, thick tail and long hair sway",
+      "keywords": "longniang dragon horns wings switch character"
+    }
+  }
+}
